@@ -1,0 +1,12 @@
+C:\Users\Windows\Desktop\KRANIOFAB\cuentas-kraniofab\src\main\java\com\kraniofab\cuentas\application\port\in\ConsultarCuentasUseCase.java
+C:\Users\Windows\Desktop\KRANIOFAB\cuentas-kraniofab\src\main\java\com\kraniofab\cuentas\application\port\out\CuentaRepositoryPort.java
+C:\Users\Windows\Desktop\KRANIOFAB\cuentas-kraniofab\src\main\java\com\kraniofab\cuentas\application\service\ConsultarCuentasService.java
+C:\Users\Windows\Desktop\KRANIOFAB\cuentas-kraniofab\src\main\java\com\kraniofab\cuentas\domain\exception\CuentaNoEncontradaException.java
+C:\Users\Windows\Desktop\KRANIOFAB\cuentas-kraniofab\src\main\java\com\kraniofab\cuentas\domain\model\Cuenta.java
+C:\Users\Windows\Desktop\KRANIOFAB\cuentas-kraniofab\src\main\java\com\kraniofab\cuentas\domain\model\EstadoCuenta.java
+C:\Users\Windows\Desktop\KRANIOFAB\cuentas-kraniofab\src\main\java\com\kraniofab\cuentas\domain\model\TipoCuenta.java
+C:\Users\Windows\Desktop\KRANIOFAB\cuentas-kraniofab\src\main\java\com\kraniofab\cuentas\infrastructure\adapter\in\rest\CuentaExceptionMapper.java
+C:\Users\Windows\Desktop\KRANIOFAB\cuentas-kraniofab\src\main\java\com\kraniofab\cuentas\infrastructure\adapter\in\rest\CuentaResource.java
+C:\Users\Windows\Desktop\KRANIOFAB\cuentas-kraniofab\src\main\java\com\kraniofab\cuentas\infrastructure\adapter\in\rest\dto\CuentaResponse.java
+C:\Users\Windows\Desktop\KRANIOFAB\cuentas-kraniofab\src\main\java\com\kraniofab\cuentas\infrastructure\adapter\in\rest\dto\ErrorResponse.java
+C:\Users\Windows\Desktop\KRANIOFAB\cuentas-kraniofab\src\main\java\com\kraniofab\cuentas\infrastructure\adapter\out\persistence\CuentaRepositoryInMemoryAdapter.java
